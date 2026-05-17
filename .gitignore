@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+artifacts/
+
+# Локальный реестр ml_cluster_loop (в репозитории только state.baseline.json)
+data/ml_cluster_loop/state.json
+data/ml_cluster_loop/state.json.tmp

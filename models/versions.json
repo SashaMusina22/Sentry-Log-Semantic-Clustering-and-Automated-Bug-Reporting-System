@@ -1,0 +1,20 @@
+[
+  {
+    "version": 5,
+    "path": "models/sbert_finetuned_v5",
+    "created_at": "2026-05-12T10:12:25.579006+00:00",
+    "stats": {
+      "source": "finetune_from_assignments_xlsx",
+      "epochs": 3,
+      "batch_size": 16,
+      "learning_rate": 1e-05,
+      "train_pairs": 8461,
+      "val_pairs": 911,
+      "clean_log": "clean_log_hybrid",
+      "n_classes": 36,
+      "samples_per_class": 40,
+      "neg_per_pos_class": 5,
+      "train_wall_sec": 486.93
+    }
+  }
+]

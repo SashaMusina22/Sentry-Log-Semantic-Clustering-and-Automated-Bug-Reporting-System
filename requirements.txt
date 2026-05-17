@@ -1,0 +1,9 @@
+# Установка: python -m venv .venv && .venv/bin/pip install -r requirements.txt
+
+requests==2.34.2
+pandas==3.0.3
+numpy==2.4.5
+sentence-transformers==5.5.0
+datasets==4.8.5
+python-dotenv==1.2.2
+openpyxl==3.1.5
